@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+paramiko>=3.0
+pydantic

@@ -1,0 +1,9 @@
+{
+  "name": "remote-admin",
+  "version": "1.0.0",
+  "description": "SSH bridge for managing remote hosts from Claude Code — connect, exec commands, stream interactive shells, and install Hive Mind on new machines",
+  "author": {
+    "name": "Daniel Stewart",
+    "email": "danielstewart77@gmail.com"
+  }
+}

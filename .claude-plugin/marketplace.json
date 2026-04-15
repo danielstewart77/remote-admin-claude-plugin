@@ -1,0 +1,17 @@
+{
+  "name": "danielstewart77",
+  "owner": {
+    "name": "Daniel Stewart",
+    "email": "danielstewart77@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "remote-admin",
+      "description": "SSH bridge for managing remote hosts and installing Hive Mind from Claude Code",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/danielstewart77/remote-admin-claude-plugin.git"
+      }
+    }
+  ]
+}

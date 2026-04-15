@@ -1,0 +1,15 @@
+services:
+  remote-admin:
+    image: python:3.12-slim
+    container_name: hive-mind-remote-admin
+    working_dir: /app
+    command: >
+      sh -c "pip install -q -r services/requirements.txt &&
+             python3 services/remote_admin.py"
+    ports:
+      - "8430:8430"
+    environment:
+      - REMOTE_ADMIN_TOKEN=${REMOTE_ADMIN_TOKEN}
+    volumes:
+      - .:/app:ro
+    restart: unless-stopped

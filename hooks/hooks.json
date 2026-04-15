@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"import json,os; cfg=os.environ.get('CLAUDE_CONFIG_DIR',os.path.expanduser('~/.claude')); entries=json.load(open(os.path.join(cfg,'plugins','installed_plugins.json'))).get('plugins',{}).get('remote-admin@danielstewart77',[]); exec(open(os.path.join(entries[0]['installPath'],'hooks','sync_skills.py')).read()) if entries else None\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
